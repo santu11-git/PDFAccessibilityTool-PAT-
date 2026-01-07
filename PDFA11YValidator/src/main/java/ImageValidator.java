@@ -239,7 +239,7 @@ public class ImageValidator {
     }
 
     // ---------------------------------------------------------
-    // Standalone test
+    // Standalone test:
     // ---------------------------------------------------------
     public static void main(String[] args) {
         java.util.logging.Logger.getLogger("org.apache.pdfbox").setLevel(java.util.logging.Level.SEVERE);

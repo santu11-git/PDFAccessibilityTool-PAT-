@@ -138,7 +138,8 @@ public class ConsolidatedReportGenerator {
         all1.put("Metadata Validator", MetadataValidator.validatePDFMetadata(pdfPath));
         all1.put("Tag Structure Validator", TagStructureValidator.validateTagStructure(pdfPath));
         all1.put("Image Validator", ImageValidator.validateImageAccessibility(pdfPath));
-        all1.put("Heading Structure Validator", HeadingStructureValidator.validateHeadingStructure(pdfPath));
+       // all1.put("Heading Structure Validator", HeadingStructureValidator.validateHeadingStructure(pdfPath));
+        all1.put("Heading Structure Validator", HeadingStructureUpdatedValidator.validateHeadingStructure(pdfPath));
         all1.put("Logical Reading Order Validator", LogicalReadingOrderValidator.validateReadingOrder(pdfPath));
         all1.put("Link & Navigation Validator", LinkNavigationValidator.validateLinkNavigation(pdfPath, false));
         all1.put("Forms & Fields Validator", FieldFormValidator.validateFormsAndFields(pdfPath));
@@ -148,7 +149,10 @@ public class ConsolidatedReportGenerator {
         all1.put("Table Structure Validator", TableStructureValidator.validateTableStructure(pdfPath));
         all1.put("Color Contrast Validator", ColorContrastValidator.validateColorContrast(pdfPath));
         all1.put("Miscellaneous Validator", MiscellaneousValidator.validateMiscChecks(pdfPath));
-
+        all1.put("Page Content Validator", PageContentUpdatedValidator.validatePageContent(pdfPath));
+        all1.put("Alternate Text Validator", AlternateTextUpdatedValidator.validateAlternateText(pdfPath));
+        all1.put("Tables Validator", TablesUpdatedValidator.validateTables(pdfPath));
+        all1.put("Document Navigation And Lists Validator", DocumentNavigationAndListsUpdatedValidator.validate(pdfPath));
         
         String outFile = "src/main/resources/Output/Accessibility_Report_"
                 + new SimpleDateFormat("yyyyMMdd_HHmmss").format(new Date()) + ".pdf";
